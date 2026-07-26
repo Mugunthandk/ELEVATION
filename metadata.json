@@ -1,0 +1,6 @@
+{
+  "name": "ELEVATION",
+  "description": "Category-specific design system and seasonal dynamic themes marketplace featuring curated luxury, fashion, beauty, tech, and interior collections with AI styling tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
